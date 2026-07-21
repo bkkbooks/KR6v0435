@@ -19,7 +19,7 @@ metadata:
     short: B
 assets:
   parts:
-  - {seq: 0, filename: KR6v0435_000-B.yaml, hash: 'sha256:26e39dc1555e17fa3b30f7a0b80590ad0854f36ad6787f2bb573413f08aced78'}
+  - {seq: 0, filename: KR6v0435_000-B.yaml, hash: 'sha256:c7231b67254553193b33eb2ab8ea2383f80f8126eba0c8739a965c9fdb8438d0'}
   - {seq: 1, filename: KR6v0435_001-B.yaml, hash: 'sha256:af68e6d50e3f605fb3e4e002c34d0402cd6aa9a924cefa38b4c08e21e81e97ee'}
   - {seq: 2, filename: KR6v0435_002-B.yaml, hash: 'sha256:6202ed80b8f48e004176d1bbf440b0aac67428d14c43b007469b0a0497acd2ec'}
   - {seq: 3, filename: KR6v0435_003-B.yaml, hash: 'sha256:da669768d013a2744d9d53773b6b06f8477f7c405f7558812f8f1647a3fde761'}
@@ -51,7 +51,7 @@ assets:
   - {seq: 29, filename: KR6v0435_029-B.yaml, hash: 'sha256:6f5240543a43b67b5916758f057385e228aa48432f5acbf25f27f94b00ede6d0'}
   - {seq: 30, filename: KR6v0435_030-B.yaml, hash: 'sha256:d4bd4dc86f4c0152d3172897fc0567f3111fd9e5795154cca22551d7658d528f'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6v0435_000-B.markers.yaml, hash: 'sha256:32684162857352d0da3eba59d761f2ddf650ca11d3bd661521879de626bd5e08'}
+  - {seq: 0, role: markers, filename: assets/KR6v0435_000-B.markers.yaml, hash: 'sha256:8a1940a532f43bdc59d34eb222e3621a035edf4423f09ee0e0f89c7e58bce7c8'}
   - {seq: 1, role: markers, filename: assets/KR6v0435_001-B.markers.yaml, hash: 'sha256:8fc3e3ab4aeb351533eb2dc64d9930a7defa651893c9b2d9e13cc88124e88019'}
   - {seq: 2, role: markers, filename: assets/KR6v0435_002-B.markers.yaml, hash: 'sha256:e9e2e548557aa7622066040bfda46e5da6b7ff9af2426e10e15b4d54eb897c0b'}
   - {seq: 3, role: markers, filename: assets/KR6v0435_003-B.markers.yaml, hash: 'sha256:cbd654afe51fe206a9fb4fef03453dece735d64dbf568429cb45380085f06cc7'}
@@ -87,7 +87,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6v0435_B_000-mulu-1
     span:
-    - front
+    - body
     - 0
     - 0
   label: 原書目錄
@@ -97,7 +97,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6v0435_B_000-mulu-2
     span:
-    - front
+    - body
     - 2434
     - 2434
   label: 表
@@ -6453,4 +6453,4 @@ table_of_contents:
   label: 人名索引
   type: mulu
   level: 1
-hash: sha256:8a6f99fe4484b31264a3de576103ff3e53932d452696634ca4cec8a12d8827fd
+hash: sha256:76ea621f6a5b7223d8d3a84c3015e6f17212099cb4a166e0bdbb3f3db32254a6

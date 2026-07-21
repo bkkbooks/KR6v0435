@@ -18,7 +18,7 @@ editions:
 - short: B
 assets:
   parts:
-  - {seq: 0, filename: KR6v0435_000.yaml, hash: 'sha256:e398ebb6ce6f6e1bbc81971659f9c1d0892f956f96cf2835101694107c822a48'}
+  - {seq: 0, filename: KR6v0435_000.yaml, hash: 'sha256:7f8c23527fe9ad0e40bca0dfb5436c23ab157eb1282bbc87b626acfcf5445e6c'}
   - {seq: 1, filename: KR6v0435_001.yaml, hash: 'sha256:1fac9185458dcc2eee4521415a4756028a3b4b5e6ef3928f1fda62963df0f5f3'}
   - {seq: 2, filename: KR6v0435_002.yaml, hash: 'sha256:9f7c232af4a49a9fdae6ce404791d528e554735dc0cfdc7fa873265001598a0c'}
   - {seq: 3, filename: KR6v0435_003.yaml, hash: 'sha256:d2d2fa2bef1b6bf72b1f9c2bf4a2b7bd778ca7557588c2f57f65c87fb5638f5d'}
@@ -50,7 +50,7 @@ assets:
   - {seq: 29, filename: KR6v0435_029.yaml, hash: 'sha256:6a57b714591662aa95c873f6b010eb3698579d9b269e83704c1f0aacd3672e33'}
   - {seq: 30, filename: KR6v0435_030.yaml, hash: 'sha256:1c07a1853fe25e55f54623545c16650bd0e2520e8e7af8a8d0e633a037eec7cb'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6v0435_000.markers.yaml, hash: 'sha256:b2635960c203c53b0a1821c07a26eba7c22326d2017ac1e8b4c2fae0b3a96bcd'}
+  - {seq: 0, role: markers, filename: assets/KR6v0435_000.markers.yaml, hash: 'sha256:c3113ad1fb1a1535cbd7c674e2f88c07498809284751083bd5bff43decf37766'}
   - {seq: 1, role: markers, filename: assets/KR6v0435_001.markers.yaml, hash: 'sha256:ae95d46c9801d6557065b52a8028c57e7544a05d9fbdbc4a208a04237d10af05'}
   - {seq: 2, role: markers, filename: assets/KR6v0435_002.markers.yaml, hash: 'sha256:973852520ab526c01cb18aa04146b115adcbd00609a51d9967042c7c4b194b8a'}
   - {seq: 3, role: markers, filename: assets/KR6v0435_003.markers.yaml, hash: 'sha256:88039b849b922dc007daebbb3425b7f45ccc51490a818b1072568c59a9405082'}
@@ -86,7 +86,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6v0435_B_000-mulu-1
     span:
-    - front
+    - body
     - 0
     - 0
   label: 原書目錄
@@ -96,7 +96,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6v0435_B_000-mulu-2
     span:
-    - front
+    - body
     - 2434
     - 2434
   label: 表
@@ -6452,7 +6452,7 @@ table_of_contents:
   label: 人名索引
   type: mulu
   level: 1
-hash: sha256:964ff441679cec5e06aa902f23dd14666762e282fac0929317d8a83c90b24ee8
+hash: sha256:6828e752fc9649354c696cf8a3c288b38086510d9cfb899fdec04407b5036741
 mappings:
 - canonical_identifier: bkk:mapping/variant-fold-v1
   hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
